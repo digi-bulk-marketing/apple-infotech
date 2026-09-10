@@ -1,9 +1,14 @@
-# Apple Infotech
+# Apple Infotech Button Whatsapp
 
-- Rebranding ID: 64ad3a032209b95ac759d83d
-- User ID: 64acc1692209b95ac751c1b5
-- App name: Apple Infotech
-- Product name: Button Sender
+Apple Infotech Button Whatsapp by Pathans Apple Infotech Pvt. Ltd..
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/apple-infotech/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/apple-infotech/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/apple-infotech/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Apple Infotech Button Whatsapp** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/apple-infotech/releases/latest) and reinstall.
