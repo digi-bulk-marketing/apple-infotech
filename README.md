@@ -1,6 +1,6 @@
 # Apple Infotech Button Whatsapp
 
-Apple Infotech Button Whatsapp by Pathans Apple Infotech Pvt. Ltd..
+Apple Infotech Button Whatsapp by Apple Infotech Button Whatsapp.
 
 ## Installation
 
